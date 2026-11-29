@@ -37,5 +37,9 @@
 ## 8. Git & GitHub
 - [GitHub for Beginners](https://youtu.be/a9u2yZvsqHA)
 - [Pro Git Book](https://git-scm.com/book/en/v2)
+
 ## 9. Computer Vision — A Glimpse
 - [How Blurs & Filters Work](https://youtu.be/C_zFhWdM4ic)
+
+## 10. Option Trading
+- [The Trillion Dollar Equation | Options Trading Mechanics](https://youtu.be/aLR2cfwh1KU)
