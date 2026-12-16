@@ -1,4 +1,4 @@
-[VOLSURFAI Resources (1).md](https://github.com/user-attachments/files/36427335/VOLSURFAI.Resources.1.md)**WEEK 1 — Learning Resources**
+**WEEK 1 — Learning Resources**
 
 **1\. OpenCV and classical computer vision** 
 
